@@ -1,6 +1,6 @@
 Welcome to the G00387786 wiki user! 
 
-I advise you to open the application on port 8200 (android / iOS view)
+**I advise you to open the application on port 8200 (android / iOS view)**
 
 My mobile application deals with the theme of Marvels films. The home page consists of 4 pages and 3 different plugins. 
 ***
@@ -16,9 +16,9 @@ The 4 buttons direct you to 4 different pages :
 ***
 There are also 4 buttons for 3 plugins :
 
-- The "My PDF" button opens a local pdf. Unfortunately it only works on mobile and not on browser. I used different plugins to do this: File, Document Viewer and File Opener.
+- The **"My PDF"** button opens a local pdf. Unfortunately it only works on mobile and not on browser. I used different plugins to do this: File, Document Viewer and File Opener.
 
-- The second button lets us know our location when we click on it. It is one of the only browser plugins that I have managed to operate on the browser despite numerous attempts with other browser plugins. The name of this plugin is Geolocation.
+- The **"Location"** button lets us know our location when we click on it. It is one of the only browser plugins that I have managed to operate on the browser despite numerous attempts with other browser plugins. The name of this plugin is Geolocation.
 
-- Finally the last two buttons allow you to look at the state of the battery of the mobile phone (its battery level in percentage and its status if it is plugged in or not). Normally it should work in a browser, but that doesn't seem to be the case. It must therefore also be tried on an Android / iOS simulator. The plugin used is Battery Status.
+- Finally the last two buttons, **"Watch"** and **"Stop"** allow you to look at the state of the battery of the mobile phone (its battery level in percentage and its status if it is plugged in or not). Normally it should work in a browser, but that doesn't seem to be the case. It must therefore also be tried on an Android / iOS simulator. The plugin used is Battery Status.
 
