@@ -1,11 +1,13 @@
 # **Welcome to the G00387786 User Guide !**
 
-**Advices**
+**Advices :**
 
-**- You should open the application on port 8200 with android view to have a better presentation**
-**- You should to do ctrl+c during the command "nmp install" if the installation is too long**
+**You should open the application on port 8200 with android view to have a better presentation.**
+**You should to do ctrl+c during the command "nmp install" if the installation is too long**.
 
-My mobile application deals with the theme of Marvels films. The home page consists of 4 pages and 3 different plugins. 
+***
+
+My mobile application deals with the theme of Marvels movies. The home page consists of 4 pages and 3 different plugins. 
 ***
 The 4 buttons direct you to 4 different pages :
 
