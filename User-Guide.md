@@ -10,13 +10,13 @@ My mobile application deals with the theme of Marvels films. The home page consi
 
 - "Marvel characters" is a page where there is a presentation of the first Avangers with for each a photo, a short summary and a video his story. Here I used the String Interpolation (Data Binding) for each movies with their titles and contents.
 
-- "Your Favorite Character" is a page where we choose our favorite character among the first avengers thanks to radio buttons. After checking your favorite character you press the button to save and you are returned to the home page where you will see below the phrase "Your favorite character is:" your character. Here I used Data Persistence.
+- "Favorite Character" is a page where we choose our favorite character among the first avengers thanks to radio buttons. After checking your favorite character you press the button to save and you are returned to the home page where you will see below the phrase "Your favorite character is:" your character. Here I used Data Persistence.
 
 There are also 4 buttons for 3 plugins : 
 
 - The "My PDF" button opens a local pdf. Unfortunately it only works on mobile and not on browser. I used different plugins to do this: File, Document Viewer and File Opener.
 
--The second button lets us know our location when we click on it. It is one of the only browser plugins that I have managed to operate on the browser despite numerous attempts with other browser plugins. The name of this plugin is Geolocation.
+- The second button lets us know our location when we click on it. It is one of the only browser plugins that I have managed to operate on the browser despite numerous attempts with other browser plugins. The name of this plugin is Geolocation.
 
 - Finally the last two buttons allow you to look at the state of the battery of the mobile phone (its battery level in percentage and its status if it is plugged in or not). Normally it should work in a browser, but that doesn't seem to be the case. It must therefore also be tried on an Android / iOS simulator. The plugin used is Battery Status.
 
