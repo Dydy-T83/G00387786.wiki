@@ -1,4 +1,4 @@
-Welcome to the G00387786 wiki user! 
+# **Welcome to the G00387786 User Guide !**
 
 **I advise you to open the application on port 8200 (android / iOS view)**
 
