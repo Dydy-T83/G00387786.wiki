@@ -1,6 +1,6 @@
 # **Welcome to the G00387786 User Guide !**
 
-**I advise you to open the application on port 8200 with android view **
+**I advise you to open the application on port 8200 with android view**
 
 My mobile application deals with the theme of Marvels films. The home page consists of 4 pages and 3 different plugins. 
 ***
