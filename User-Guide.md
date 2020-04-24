@@ -16,7 +16,7 @@ The 4 buttons direct you to 4 different pages :
 
 - **"Marvel characters"** is a page where there is a presentation of the first Avangers with for each a photo, a short summary and a video his story. Here I used the String Interpolation (Data Binding) for each movies with their titles and contents.
 
-- **"avengers movies"** is a page where I used JSON data from an external URL of the omdbapi site. These data relate only to films having in their names "avengers". Here I used a service.
+- **"avengers movies"** is a page where I used JSON data from an external URL of the omdbapi site. These data relate only to films having in their names "avengers". JSON data may take a while to arrive depending on the connection. Here I used a service.
 
 - **"Favorite Character"** is a page where we choose our favorite character among the first avengers thanks to radio buttons. After checking your favorite character you press the button to save and you are returned to the home page where you will see below the phrase "Your favorite character is:" your character. Here I used Data Persistence.
 
