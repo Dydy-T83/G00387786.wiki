@@ -2,7 +2,7 @@
 
 **Advices :**
 
-**You should to do ctrl+c during the command "nmp install" if the installation is too long.**
+**You should to do ctrl+c during the command "nmp install" if the installation is too long or block. Installation will be done correctly after that**
 **You should also open the application on port 8200 with android view to have a better presentation.**
 
 
