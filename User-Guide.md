@@ -1,6 +1,9 @@
 # **Welcome to the G00387786 User Guide !**
 
-**I advise you to open the application on port 8200 with android view**
+**Advices**
+
+**- You should open the application on port 8200 with android view to have a better presentation**
+**- You should to do ctrl+c during the command "nmp install" if the installation is too long**
 
 My mobile application deals with the theme of Marvels films. The home page consists of 4 pages and 3 different plugins. 
 ***
@@ -13,6 +16,9 @@ The 4 buttons direct you to 4 different pages :
 - **"avengers movies"** is a page where I used JSON data from an external URL of the omdbapi site. These data relate only to films having in their names "avengers". Here I used a service.
 
 - **"Favorite Character"** is a page where we choose our favorite character among the first avengers thanks to radio buttons. After checking your favorite character you press the button to save and you are returned to the home page where you will see below the phrase "Your favorite character is:" your character. Here I used Data Persistence.
+
+Whether on the home page or on each of the pages (except the "Favorite Character" page) you can navigate between the pages using the buttons at the top of each page. You can also return to the home page using to the arrows at the top left of the application (found on the 4 pages).
+
 ***
 There are also 4 buttons for 3 plugins :
 
